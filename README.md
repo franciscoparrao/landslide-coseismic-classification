@@ -2,7 +2,7 @@
 
 Code accompanying the paper:
 
-> Parra, F., Bonacic, C., Gil-Costa, V., Marín, M. (2026). Patch-level co-seismic landslide classification from SAR and topographic features: data dredging bias, scale-dependent feature importance, and cross-event applicability for the 2010 Maule (Chile) and 2018 Hokkaido (Japan) earthquakes. *Computers & Geosciences*. [DOI pending]
+> Parra, F., Gil-Costa, V., Bonacic, C., Marín, M. (2026). Patch-level co-seismic landslide classification from SAR and topographic features: data dredging bias, scale-dependent feature importance, and cross-event applicability for the 2010 Maule (Chile) and 2018 Hokkaido (Japan) earthquakes. *Computers & Geosciences*. [DOI pending]
 
 ## Overview
 
@@ -141,7 +141,7 @@ If you use this code, please cite:
 
 ```bibtex
 @article{parra2026landslide,
-  author  = {Parra, F. and Bonacic, C. and Gil-Costa, V. and Mar{\'i}n, M.},
+  author  = {Parra, F. and Gil-Costa, V. and Bonacic, C. and Mar{\'i}n, M.},
   title   = {Patch-level co-seismic landslide classification from {SAR} and topographic features:
              data dredging bias, scale-dependent feature importance, and cross-event applicability
              for the 2010 {Maule} (Chile) and 2018 {Hokkaido} (Japan) earthquakes},
