@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+type: software
+title: "Patch-level co-seismic landslide classification"
+authors:
+  - family-names: Parra
+    given-names: Francisco
+    affiliation: "Departamento de Ingeniería Informática, Universidad de Santiago de Chile"
+    email: francisco.parra.o@usach.cl
+  - family-names: Bonacic
+    given-names: Carolina
+    affiliation: "Departamento de Ingeniería Informática, Universidad de Santiago de Chile"
+  - family-names: Gil-Costa
+    given-names: Verónica
+    affiliation: "Universidad Nacional de San Luis, Argentina"
+  - family-names: Marín
+    given-names: Mauricio
+    affiliation: "Departamento de Ingeniería Informática, Universidad de Santiago de Chile"
+license: MIT
+repository-code: "https://github.com/franciscoparrao/landslide-coseismic-classification"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Parra
+      given-names: Francisco
+    - family-names: Bonacic
+      given-names: Carolina
+    - family-names: Gil-Costa
+      given-names: Verónica
+    - family-names: Marín
+      given-names: Mauricio
+  title: "Patch-level co-seismic landslide classification from SAR and topographic features: data dredging bias, scale-dependent feature importance, and cross-event applicability for the 2010 Maule (Chile) and 2018 Hokkaido (Japan) earthquakes"
+  journal: "Computers & Geosciences"
+  year: 2026

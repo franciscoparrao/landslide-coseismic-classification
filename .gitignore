@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data (deposited in Zenodo)
+*.h5
+*.tif
+*.tiff
+*.npz
+data/raw/
+data/cache/
+
+# Results (generated)
+results/
+outputs/
+figures/*.png
+figures/*.pdf
+catboost_info/
+
+# LaTeX
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
